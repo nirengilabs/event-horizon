@@ -13,5 +13,5 @@ h3{font-size:16px;margin:20px 0 4px}
 .lang a{border:1px solid var(--line);border-radius:999px;padding:4px 14px;color:var(--ink);text-decoration:none;font-size:14px}
 section{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:8px 24px 24px;margin-bottom:24px}
 a{color:var(--accent)}
-ul{padding-left:20px}
+ul{padding-inline-start:20px}
 footer{color:var(--soft);font-size:14px;text-align:center}
